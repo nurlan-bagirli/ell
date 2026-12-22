@@ -5,12 +5,1208 @@ import { Activity, Award, BookOpen, Brain, Check, ChevronDown, ChevronRight, Cir
 type Page = 'Overview' | 'Grammar Lab' | 'Practice Lab' | 'Sentence Builder' | 'Vocabulary' | 'Mistake Journal' | 'Smart Review' | 'Progress'
 type Question = { id:number; prompt:string; options:string[]; answer:string; explanation:string; unit:string }
 const questions:Question[] = [
- {id:1,unit:'Present Continuous',prompt:'Look! The children ___ in the garden.',options:['play','are playing','plays'],answer:'are playing',explanation:'Look! hadisənin hazırda baş verdiyini göstərir. Cəm mübtəda ilə are + verb-ing işlənir.'},
- {id:2,unit:'Present Simple',prompt:'My brother ___ to work by bus every day.',options:['go','goes','is go'],answer:'goes',explanation:'Every day vərdiş bildirir. He / she / it ilə əsas feilə -s artırılır.'},
- {id:3,unit:'Present Simple',prompt:'___ she speak English?',options:['Do','Does','Is'],answer:'Does',explanation:'She ilə sual qurarkən does işlənir. Əsas feil speak formasında qalır.'},
- {id:4,unit:'Present Continuous',prompt:'I ___ dinner at the moment.',options:['cook','cooks','am cooking'],answer:'am cooking',explanation:'At the moment indiki anda davam edən hərəkəti bildirir: am + cooking.'},
- {id:5,unit:'Present Simple',prompt:'We ___ coffee in the evening.',options:["don’t drink","doesn’t drink","aren’t drink"],answer:"don’t drink",explanation:'We ilə inkar üçün don’t + feil-in ilkin forması istifadə olunur.'}
+ {
+  "id": 1,
+  "unit": "Present Continuous",
+  "prompt": "Look! The children ___ in the garden.",
+  "options": [
+   "are playing",
+   "play",
+   "plays"
+  ],
+  "answer": "are playing",
+  "explanation": "Look! hazırda baş verən hərəkəti göstərir: are + verb-ing."
+ },
+ {
+  "id": 2,
+  "unit": "Present Continuous",
+  "prompt": "I ___ my English right now.",
+  "options": [
+   "am studying",
+   "study",
+   "studies"
+  ],
+  "answer": "am studying",
+  "explanation": "Right now indiki anda davam edən hərəkətdir."
+ },
+ {
+  "id": 3,
+  "unit": "Present Continuous",
+  "prompt": "They ___ TV at the moment.",
+  "options": [
+   "are watching",
+   "watch",
+   "watches"
+  ],
+  "answer": "are watching",
+  "explanation": "They ilə are + verb-ing işlənir."
+ },
+ {
+  "id": 4,
+  "unit": "Present Continuous",
+  "prompt": "She ___ dinner now.",
+  "options": [
+   "is making",
+   "makes",
+   "make"
+  ],
+  "answer": "is making",
+  "explanation": "She ilə is + verb-ing."
+ },
+ {
+  "id": 5,
+  "unit": "Present Continuous",
+  "prompt": "Why ___ you laughing?",
+  "options": [
+   "are",
+   "do",
+   "is"
+  ],
+  "answer": "are",
+  "explanation": "You ilə Present Continuous sualında are işlənir."
+ },
+ {
+  "id": 6,
+  "unit": "Present Continuous",
+  "prompt": "___ he working today?",
+  "options": [
+   "Is",
+   "Does",
+   "Are"
+  ],
+  "answer": "Is",
+  "explanation": "He ilə sual forması Is he working? olur."
+ },
+ {
+  "id": 7,
+  "unit": "Present Continuous",
+  "prompt": "I ___ not sleeping.",
+  "options": [
+   "am",
+   "is",
+   "are"
+  ],
+  "answer": "am",
+  "explanation": "I ilə am not işlənir."
+ },
+ {
+  "id": 8,
+  "unit": "Present Continuous",
+  "prompt": "My phone ___ charging.",
+  "options": [
+   "is",
+   "are",
+   "am"
+  ],
+  "answer": "is",
+  "explanation": "My phone təkdir; is charging."
+ },
+ {
+  "id": 9,
+  "unit": "Present Continuous",
+  "prompt": "Please be quiet. The baby ___.",
+  "options": [
+   "is sleeping",
+   "sleeps",
+   "sleep"
+  ],
+  "answer": "is sleeping",
+  "explanation": "Hazırda davam edən hərəkət: is sleeping."
+ },
+ {
+  "id": 10,
+  "unit": "Present Continuous",
+  "prompt": "What ___ she reading?",
+  "options": [
+   "is",
+   "does",
+   "are"
+  ],
+  "answer": "is",
+  "explanation": "She ilə is işlənir."
+ },
+ {
+  "id": 11,
+  "unit": "Present Continuous",
+  "prompt": "You ___ too fast. Please slow down.",
+  "options": [
+   "are driving",
+   "drive",
+   "drives"
+  ],
+  "answer": "are driving",
+  "explanation": "Danışıq anında davam edən hərəkət."
+ },
+ {
+  "id": 12,
+  "unit": "Present Continuous",
+  "prompt": "The students ___ an exam now.",
+  "options": [
+   "are taking",
+   "take",
+   "takes"
+  ],
+  "answer": "are taking",
+  "explanation": "The students cəmdir: are taking."
+ },
+ {
+  "id": 13,
+  "unit": "Present Continuous",
+  "prompt": "I ___ my car today.",
+  "options": [
+   "am not driving",
+   "don't driving",
+   "isn't driving"
+  ],
+  "answer": "am not driving",
+  "explanation": "I ilə inkar am not + driving."
+ },
+ {
+  "id": 14,
+  "unit": "Present Continuous",
+  "prompt": "Look! The bus ___.",
+  "options": [
+   "is coming",
+   "comes",
+   "come"
+  ],
+  "answer": "is coming",
+  "explanation": "Look! hazırda baş verən hadisəyə işarə edir."
+ },
+ {
+  "id": 15,
+  "unit": "Present Continuous",
+  "prompt": "We ___ for the bus at the moment.",
+  "options": [
+   "are waiting",
+   "wait",
+   "waits"
+  ],
+  "answer": "are waiting",
+  "explanation": "At the moment Present Continuous siqnalıdır."
+ },
+ {
+  "id": 16,
+  "unit": "Present Continuous",
+  "prompt": "He ___ to music now.",
+  "options": [
+   "is listening",
+   "listens",
+   "listen"
+  ],
+  "answer": "is listening",
+  "explanation": "He ilə is + listening."
+ },
+ {
+  "id": 17,
+  "unit": "Present Continuous",
+  "prompt": "___ you waiting for someone?",
+  "options": [
+   "Are",
+   "Do",
+   "Is"
+  ],
+  "answer": "Are",
+  "explanation": "You ilə sual Are you waiting? olur."
+ },
+ {
+  "id": 18,
+  "unit": "Present Continuous",
+  "prompt": "The dog ___ under the table now.",
+  "options": [
+   "is sitting",
+   "sits",
+   "sit"
+  ],
+  "answer": "is sitting",
+  "explanation": "The dog təkdir və hərəkət indi gedir."
+ },
+ {
+  "id": 19,
+  "unit": "Present Continuous",
+  "prompt": "My parents ___ in Baku this month.",
+  "options": [
+   "are staying",
+   "stay",
+   "stays"
+  ],
+  "answer": "are staying",
+  "explanation": "This month müvəqqəti vəziyyəti göstərir."
+ },
+ {
+  "id": 20,
+  "unit": "Present Continuous",
+  "prompt": "I ___ dinner, so I can't talk.",
+  "options": [
+   "am cooking",
+   "cook",
+   "cooks"
+  ],
+  "answer": "am cooking",
+  "explanation": "Hazırda davam edən fəaliyyət: am cooking."
+ },
+ {
+  "id": 21,
+  "unit": "Present Continuous",
+  "prompt": "It ___ getting dark.",
+  "options": [
+   "is",
+   "are",
+   "does"
+  ],
+  "answer": "is",
+  "explanation": "It ilə is işlənir."
+ },
+ {
+  "id": 22,
+  "unit": "Present Continuous",
+  "prompt": "Why ___ they running?",
+  "options": [
+   "are",
+   "do",
+   "is"
+  ],
+  "answer": "are",
+  "explanation": "They ilə are işlənir."
+ },
+ {
+  "id": 23,
+  "unit": "Present Continuous",
+  "prompt": "She ___ a blue jacket today.",
+  "options": [
+   "is wearing",
+   "wears",
+   "wear"
+  ],
+  "answer": "is wearing",
+  "explanation": "Today müvəqqəti hazırkı geyimi təsvir edir."
+ },
+ {
+  "id": 24,
+  "unit": "Present Continuous",
+  "prompt": "The workers ___ the road this week.",
+  "options": [
+   "are repairing",
+   "repair",
+   "repairs"
+  ],
+  "answer": "are repairing",
+  "explanation": "This week müvəqqəti davam edən prosesi göstərir."
+ },
+ {
+  "id": 25,
+  "unit": "Present Continuous",
+  "prompt": "I ___ this question.",
+  "options": [
+   "don't understand",
+   "am not understanding",
+   "doesn't understand"
+  ],
+  "answer": "don't understand",
+  "explanation": "Understand adətən state verb-dir; Present Simple işlənir."
+ },
+ {
+  "id": 26,
+  "unit": "Present Simple",
+  "prompt": "My father ___ to work every morning.",
+  "options": [
+   "drives",
+   "drive",
+   "is drive"
+  ],
+  "answer": "drives",
+  "explanation": "Every morning vərdişdir; my father ilə drive + s."
+ },
+ {
+  "id": 27,
+  "unit": "Present Simple",
+  "prompt": "We ___ English three times a week.",
+  "options": [
+   "study",
+   "studies",
+   "are study"
+  ],
+  "answer": "study",
+  "explanation": "We ilə feil ilkin formada qalır."
+ },
+ {
+  "id": 28,
+  "unit": "Present Simple",
+  "prompt": "She ___ coffee.",
+  "options": [
+   "doesn't drink",
+   "don't drink",
+   "isn't drink"
+  ],
+  "answer": "doesn't drink",
+  "explanation": "She ilə inkar doesn't + feil-in ilkin formasıdır."
+ },
+ {
+  "id": 29,
+  "unit": "Present Simple",
+  "prompt": "___ your brother play football?",
+  "options": [
+   "Does",
+   "Do",
+   "Is"
+  ],
+  "answer": "Does",
+  "explanation": "Your brother üçün sualda does işlənir."
+ },
+ {
+  "id": 30,
+  "unit": "Present Simple",
+  "prompt": "I usually ___ up at seven.",
+  "options": [
+   "get",
+   "gets",
+   "am get"
+  ],
+  "answer": "get",
+  "explanation": "I ilə Present Simple: get."
+ },
+ {
+  "id": 31,
+  "unit": "Present Simple",
+  "prompt": "Water ___ at 100°C.",
+  "options": [
+   "boils",
+   "boil",
+   "is boiling"
+  ],
+  "answer": "boils",
+  "explanation": "Ümumi fakt Present Simple ilə ifadə olunur."
+ },
+ {
+  "id": 32,
+  "unit": "Present Simple",
+  "prompt": "They ___ near the city centre.",
+  "options": [
+   "live",
+   "lives",
+   "are live"
+  ],
+  "answer": "live",
+  "explanation": "They ilə live işlənir."
+ },
+ {
+  "id": 33,
+  "unit": "Present Simple",
+  "prompt": "He ___ TV every evening.",
+  "options": [
+   "watches",
+   "watch",
+   "watching"
+  ],
+  "answer": "watches",
+  "explanation": "He ilə watch → watches."
+ },
+ {
+  "id": 34,
+  "unit": "Present Simple",
+  "prompt": "How often ___ you exercise?",
+  "options": [
+   "do",
+   "does",
+   "are"
+  ],
+  "answer": "do",
+  "explanation": "You ilə sual köməkçisi do-dur."
+ },
+ {
+  "id": 35,
+  "unit": "Present Simple",
+  "prompt": "My sister ___ in a bank.",
+  "options": [
+   "works",
+   "work",
+   "working"
+  ],
+  "answer": "works",
+  "explanation": "My sister = she; works."
+ },
+ {
+  "id": 36,
+  "unit": "Present Simple",
+  "prompt": "We ___ meat every day.",
+  "options": [
+   "don't eat",
+   "doesn't eat",
+   "aren't eat"
+  ],
+  "answer": "don't eat",
+  "explanation": "We ilə inkar don't + eat."
+ },
+ {
+  "id": 37,
+  "unit": "Present Simple",
+  "prompt": "The shop ___ at nine o'clock.",
+  "options": [
+   "opens",
+   "open",
+   "is open"
+  ],
+  "answer": "opens",
+  "explanation": "Müntəzəm iş saatı Present Simple ilə verilir."
+ },
+ {
+  "id": 38,
+  "unit": "Present Simple",
+  "prompt": "He ___ understand this rule.",
+  "options": [
+   "doesn't",
+   "don't",
+   "isn't"
+  ],
+  "answer": "doesn't",
+  "explanation": "He ilə doesn't; əsas feil understand qalır."
+ },
+ {
+  "id": 39,
+  "unit": "Present Simple",
+  "prompt": "___ they speak Russian?",
+  "options": [
+   "Do",
+   "Does",
+   "Are"
+  ],
+  "answer": "Do",
+  "explanation": "They ilə sualda do işlənir."
+ },
+ {
+  "id": 40,
+  "unit": "Present Simple",
+  "prompt": "My train ___ at 8:30 every day.",
+  "options": [
+   "leaves",
+   "leave",
+   "is leave"
+  ],
+  "answer": "leaves",
+  "explanation": "Cədvəl üzrə təkrarlanan vaxt: leaves."
+ },
+ {
+  "id": 41,
+  "unit": "Present Simple",
+  "prompt": "I never ___ breakfast late.",
+  "options": [
+   "have",
+   "has",
+   "am having"
+  ],
+  "answer": "have",
+  "explanation": "I ilə have; never vərdiş bildirir."
+ },
+ {
+  "id": 42,
+  "unit": "Present Simple",
+  "prompt": "She ___ to the gym on Mondays.",
+  "options": [
+   "goes",
+   "go",
+   "is go"
+  ],
+  "answer": "goes",
+  "explanation": "She ilə go → goes."
+ },
+ {
+  "id": 43,
+  "unit": "Present Simple",
+  "prompt": "Where ___ your parents work?",
+  "options": [
+   "do",
+   "does",
+   "are"
+  ],
+  "answer": "do",
+  "explanation": "Your parents cəmdir; do işlənir."
+ },
+ {
+  "id": 44,
+  "unit": "Present Simple",
+  "prompt": "The Earth ___ around the Sun.",
+  "options": [
+   "moves",
+   "move",
+   "is move"
+  ],
+  "answer": "moves",
+  "explanation": "Ümumi fakt Present Simple ilə ifadə olunur."
+ },
+ {
+  "id": 45,
+  "unit": "Present Simple",
+  "prompt": "He ___ his car on Sundays.",
+  "options": [
+   "washes",
+   "wash",
+   "washing"
+  ],
+  "answer": "washes",
+  "explanation": "He ilə wash → washes."
+ },
+ {
+  "id": 46,
+  "unit": "Present Simple",
+  "prompt": "I ___ what you mean.",
+  "options": [
+   "know",
+   "am knowing",
+   "knows"
+  ],
+  "answer": "know",
+  "explanation": "Know state verb-dir; I know işlənir."
+ },
+ {
+  "id": 47,
+  "unit": "Present Simple",
+  "prompt": "My friends ___ football after work.",
+  "options": [
+   "play",
+   "plays",
+   "are play"
+  ],
+  "answer": "play",
+  "explanation": "My friends cəmdir; play."
+ },
+ {
+  "id": 48,
+  "unit": "Present Simple",
+  "prompt": "What time ___ the film start?",
+  "options": [
+   "does",
+   "do",
+   "is"
+  ],
+  "answer": "does",
+  "explanation": "The film təkdir; does + start."
+ },
+ {
+  "id": 49,
+  "unit": "Present Simple",
+  "prompt": "We usually ___ the bus to work.",
+  "options": [
+   "take",
+   "takes",
+   "are take"
+  ],
+  "answer": "take",
+  "explanation": "We ilə take; usually vərdiş bildirir."
+ },
+ {
+  "id": 50,
+  "unit": "Present Simple",
+  "prompt": "You ___ very good English.",
+  "options": [
+   "speak",
+   "speaks",
+   "are speak"
+  ],
+  "answer": "speak",
+  "explanation": "You ilə speak; əlavə -s yoxdur."
+ },
+ {
+  "id": 51,
+  "unit": "Mixed practice",
+  "prompt": "I usually walk to work, but today I ___.",
+  "options": [
+   "am driving",
+   "drive",
+   "drives"
+  ],
+  "answer": "am driving",
+  "explanation": "Usually vərdişdir, today isə bugünkü müvəqqəti hərəkətdir."
+ },
+ {
+  "id": 52,
+  "unit": "Mixed practice",
+  "prompt": "He ___ every day, but he ___ today.",
+  "options": [
+   "works / isn't working",
+   "is working / doesn't work",
+   "work / not working"
+  ],
+  "answer": "works / isn't working",
+  "explanation": "Every day Present Simple, today üçün Present Continuous."
+ },
+ {
+  "id": 53,
+  "unit": "Mixed practice",
+  "prompt": "Listen! Somebody ___ at the door.",
+  "options": [
+   "is knocking",
+   "knocks",
+   "knock"
+  ],
+  "answer": "is knocking",
+  "explanation": "Listen! hazırda baş verən səsi bildirir."
+ },
+ {
+  "id": 54,
+  "unit": "Mixed practice",
+  "prompt": "She ___ in London, but this month she ___ with us.",
+  "options": [
+   "lives / is staying",
+   "is living / stays",
+   "live / stay"
+  ],
+  "answer": "lives / is staying",
+  "explanation": "Daimi yaşayış lives, müvəqqəti qalmaq is staying."
+ },
+ {
+  "id": 55,
+  "unit": "Mixed practice",
+  "prompt": "I ___ spicy food.",
+  "options": [
+   "don't like",
+   "am not liking",
+   "doesn't like"
+  ],
+  "answer": "don't like",
+  "explanation": "Like state verb-dir; I don't like."
+ },
+ {
+  "id": 56,
+  "unit": "Mixed practice",
+  "prompt": "Why ___ you ___ a coat indoors?",
+  "options": [
+   "are / wearing",
+   "do / wear",
+   "is / wearing"
+  ],
+  "answer": "are / wearing",
+  "explanation": "Hazırkı geyim: are you wearing."
+ },
+ {
+  "id": 57,
+  "unit": "Mixed practice",
+  "prompt": "He ___ usually ___ coffee at night.",
+  "options": [
+   "doesn't / drink",
+   "don't / drinks",
+   "isn't / drinking"
+  ],
+  "answer": "doesn't / drink",
+  "explanation": "Present Simple inkar: doesn't + drink."
+ },
+ {
+  "id": 58,
+  "unit": "Mixed practice",
+  "prompt": "They ___ a meeting every Monday.",
+  "options": [
+   "have",
+   "are having",
+   "has"
+  ],
+  "answer": "have",
+  "explanation": "Every Monday təkrarlanan rutin: have."
+ },
+ {
+  "id": 59,
+  "unit": "Mixed practice",
+  "prompt": "They ___ a meeting right now.",
+  "options": [
+   "are having",
+   "have",
+   "has"
+  ],
+  "answer": "are having",
+  "explanation": "Right now: are having."
+ },
+ {
+  "id": 60,
+  "unit": "Mixed practice",
+  "prompt": "___ your mother working today?",
+  "options": [
+   "Is",
+   "Does",
+   "Are"
+  ],
+  "answer": "Is",
+  "explanation": "Your mother = she; Is your mother working?"
+ },
+ {
+  "id": 61,
+  "unit": "Mixed practice",
+  "prompt": "What ___ your mother do?",
+  "options": [
+   "does",
+   "is",
+   "do"
+  ],
+  "answer": "does",
+  "explanation": "What does she do? peşə və ya iş soruşur."
+ },
+ {
+  "id": 62,
+  "unit": "Mixed practice",
+  "prompt": "What ___ your mother doing now?",
+  "options": [
+   "is",
+   "does",
+   "do"
+  ],
+  "answer": "is",
+  "explanation": "Now hərəkəti soruşur: What is she doing?"
+ },
+ {
+  "id": 63,
+  "unit": "Mixed practice",
+  "prompt": "I ___ my keys. Do you know where they are?",
+  "options": [
+   "can't find",
+   "am not finding",
+   "doesn't find"
+  ],
+  "answer": "can't find",
+  "explanation": "Find burada vəziyyət bildirir."
+ },
+ {
+  "id": 64,
+  "unit": "Mixed practice",
+  "prompt": "Please don't make noise. I ___.",
+  "options": [
+   "am trying to concentrate",
+   "try to concentrate",
+   "tries concentrating"
+  ],
+  "answer": "am trying to concentrate",
+  "explanation": "Hazırda davam edən cəhd: am trying."
+ },
+ {
+  "id": 65,
+  "unit": "Mixed practice",
+  "prompt": "He ___ to work by bus, but this week he ___ a taxi.",
+  "options": [
+   "usually goes / is taking",
+   "is usually going / takes",
+   "go / taking"
+  ],
+  "answer": "usually goes / is taking",
+  "explanation": "Adət: usually goes; müvəqqəti seçim: is taking."
+ },
+ {
+  "id": 66,
+  "unit": "Mixed practice",
+  "prompt": "The children ___ outside every afternoon.",
+  "options": [
+   "play",
+   "are playing",
+   "plays"
+  ],
+  "answer": "play",
+  "explanation": "Every afternoon rutin bildirir."
+ },
+ {
+  "id": 67,
+  "unit": "Mixed practice",
+  "prompt": "The children ___ outside now.",
+  "options": [
+   "are playing",
+   "play",
+   "plays"
+  ],
+  "answer": "are playing",
+  "explanation": "Now davam edən hərəkətdir."
+ },
+ {
+  "id": 68,
+  "unit": "Mixed practice",
+  "prompt": "I ___ what you ___.",
+  "options": [
+   "don't understand / are saying",
+   "am not understanding / say",
+   "doesn't understand / says"
+  ],
+  "answer": "don't understand / are saying",
+  "explanation": "Understand state verb-dir; are saying hazırda deyilənləri bildirir."
+ },
+ {
+  "id": 69,
+  "unit": "Mixed practice",
+  "prompt": "My car ___ well these days.",
+  "options": [
+   "isn't running",
+   "doesn't running",
+   "not runs"
+  ],
+  "answer": "isn't running",
+  "explanation": "These days müvəqqəti vəziyyət: isn't running."
+ },
+ {
+  "id": 70,
+  "unit": "Mixed practice",
+  "prompt": "She ___ three languages.",
+  "options": [
+   "speaks",
+   "is speaking",
+   "speak"
+  ],
+  "answer": "speaks",
+  "explanation": "Bacarıq və fakt Present Simple: speaks."
+ },
+ {
+  "id": 71,
+  "unit": "Mixed practice",
+  "prompt": "She ___ to a customer at the moment.",
+  "options": [
+   "is speaking",
+   "speaks",
+   "speak"
+  ],
+  "answer": "is speaking",
+  "explanation": "At the moment: is speaking."
+ },
+ {
+  "id": 72,
+  "unit": "Mixed practice",
+  "prompt": "We ___ the answer.",
+  "options": [
+   "don't know",
+   "aren't knowing",
+   "doesn't know"
+  ],
+  "answer": "don't know",
+  "explanation": "Know state verb-dir; we don't know."
+ },
+ {
+  "id": 73,
+  "unit": "Mixed practice",
+  "prompt": "The bus ___ at 7:15 tomorrow morning.",
+  "options": [
+   "leaves",
+   "is leave",
+   "leave"
+  ],
+  "answer": "leaves",
+  "explanation": "Rəsmi cədvəl üzrə vaxt Present Simple ilə verilə bilər."
+ },
+ {
+  "id": 74,
+  "unit": "Mixed practice",
+  "prompt": "I ___ my dentist tomorrow at 10. It's arranged.",
+  "options": [
+   "am seeing",
+   "see usually",
+   "am see"
+  ],
+  "answer": "am seeing",
+  "explanation": "Razılaşdırılmış gələcək görüş üçün Present Continuous işlənir."
+ },
+ {
+  "id": 75,
+  "unit": "Mixed practice",
+  "prompt": "She ___ at home today because she is ill.",
+  "options": [
+   "is staying",
+   "stays",
+   "stay"
+  ],
+  "answer": "is staying",
+  "explanation": "Today müvəqqəti vəziyyətdir."
+ },
+ {
+  "id": 76,
+  "unit": "Mixed practice",
+  "prompt": "He ___ his emails every morning.",
+  "options": [
+   "checks",
+   "is checking",
+   "check"
+  ],
+  "answer": "checks",
+  "explanation": "Every morning rutin bildirir."
+ },
+ {
+  "id": 77,
+  "unit": "Mixed practice",
+  "prompt": "He ___ an email now.",
+  "options": [
+   "is writing",
+   "writes",
+   "write"
+  ],
+  "answer": "is writing",
+  "explanation": "Now davam edən hərəkətdir."
+ },
+ {
+  "id": 78,
+  "unit": "Mixed practice",
+  "prompt": "___ you need any help?",
+  "options": [
+   "Do",
+   "Are",
+   "Does"
+  ],
+  "answer": "Do",
+  "explanation": "Need state verb-dir; Do you need?"
+ },
+ {
+  "id": 79,
+  "unit": "Mixed practice",
+  "prompt": "___ you waiting for the doctor?",
+  "options": [
+   "Are",
+   "Do",
+   "Does"
+  ],
+  "answer": "Are",
+  "explanation": "Waiting hərəkətinə görə Present Continuous sualıdır."
+ },
+ {
+  "id": 80,
+  "unit": "Mixed practice",
+  "prompt": "Which sentence is correct?",
+  "options": [
+   "Does he work here?",
+   "Does he works here?",
+   "Is he work here?"
+  ],
+  "answer": "Does he work here?",
+  "explanation": "Does köməkçi feili gəldikdə əsas feil work formasında qalır."
+ },
+ {
+  "id": 81,
+  "unit": "Mixed practice",
+  "prompt": "Which sentence is correct?",
+  "options": [
+   "I am not working today.",
+   "I don't working today.",
+   "I not am working today."
+  ],
+  "answer": "I am not working today.",
+  "explanation": "Present Continuous inkarı am not + verb-ing."
+ },
+ {
+  "id": 82,
+  "unit": "Mixed practice",
+  "prompt": "Choose the correct negative: She ___ now.",
+  "options": [
+   "isn't studying",
+   "doesn't studying",
+   "not studies"
+  ],
+  "answer": "isn't studying",
+  "explanation": "She ilə isn't + studying."
+ },
+ {
+  "id": 83,
+  "unit": "Mixed practice",
+  "prompt": "Choose the correct question: ___ they live here?",
+  "options": [
+   "Do",
+   "Are",
+   "Does"
+  ],
+  "answer": "Do",
+  "explanation": "Live daimi yaşayış faktıdır; Do they live?"
+ },
+ {
+  "id": 84,
+  "unit": "Mixed practice",
+  "prompt": "Choose the correct question: ___ they living here this month?",
+  "options": [
+   "Are",
+   "Do",
+   "Does"
+  ],
+  "answer": "Are",
+  "explanation": "Living müvəqqəti vəziyyətdir; Are they living?"
+ },
+ {
+  "id": 85,
+  "unit": "Mixed practice",
+  "prompt": "He ___ a shower every morning.",
+  "options": [
+   "has",
+   "is having",
+   "have"
+  ],
+  "answer": "has",
+  "explanation": "Every morning rutin: has a shower."
+ },
+ {
+  "id": 86,
+  "unit": "Mixed practice",
+  "prompt": "He ___ a shower at the moment.",
+  "options": [
+   "is having",
+   "has",
+   "have"
+  ],
+  "answer": "is having",
+  "explanation": "At the moment: is having a shower."
+ },
+ {
+  "id": 87,
+  "unit": "Mixed practice",
+  "prompt": "I ___ from Azerbaijan.",
+  "options": [
+   "come",
+   "am coming",
+   "comes"
+  ],
+  "answer": "come",
+  "explanation": "Mənşə/fakt Present Simple: come."
+ },
+ {
+  "id": 88,
+  "unit": "Mixed practice",
+  "prompt": "I ___ home now. See you soon!",
+  "options": [
+   "am coming",
+   "come",
+   "comes"
+  ],
+  "answer": "am coming",
+  "explanation": "İndi hərəkət: am coming."
+ },
+ {
+  "id": 89,
+  "unit": "Mixed practice",
+  "prompt": "My wife ___ dinner on weekdays.",
+  "options": [
+   "cooks",
+   "is cooking",
+   "cook"
+  ],
+  "answer": "cooks",
+  "explanation": "On weekdays təkrarlanan rutin; cooks."
+ },
+ {
+  "id": 90,
+  "unit": "Mixed practice",
+  "prompt": "My wife ___ dinner now.",
+  "options": [
+   "is cooking",
+   "cooks",
+   "cook"
+  ],
+  "answer": "is cooking",
+  "explanation": "Now davam edən hərəkət; is cooking."
+ },
+ {
+  "id": 91,
+  "unit": "Mixed practice",
+  "prompt": "The sun ___ in the east.",
+  "options": [
+   "rises",
+   "is rising",
+   "rise"
+  ],
+  "answer": "rises",
+  "explanation": "Ümumi fakt Present Simple: rises."
+ },
+ {
+  "id": 92,
+  "unit": "Mixed practice",
+  "prompt": "Look at the sky! The sun ___.",
+  "options": [
+   "is setting",
+   "sets",
+   "set"
+  ],
+  "answer": "is setting",
+  "explanation": "Look at the sky hazırda müşahidə edilən hərəkətdir."
+ },
+ {
+  "id": 93,
+  "unit": "Mixed practice",
+  "prompt": "I ___ this phone is reliable.",
+  "options": [
+   "think",
+   "am thinking",
+   "thinks"
+  ],
+  "answer": "think",
+  "explanation": "Think fikir bildirdikdə Present Simple işlənir."
+ },
+ {
+  "id": 94,
+  "unit": "Mixed practice",
+  "prompt": "I ___ about changing my job these days.",
+  "options": [
+   "am thinking",
+   "think",
+   "thinks"
+  ],
+  "answer": "am thinking",
+  "explanation": "Hazırda düşünmə prosesi: am thinking."
+ },
+ {
+  "id": 95,
+  "unit": "Mixed practice",
+  "prompt": "She ___ two brothers.",
+  "options": [
+   "has",
+   "is having",
+   "have"
+  ],
+  "answer": "has",
+  "explanation": "Sahiblik bildirən have Present Simple işlənir."
+ },
+ {
+  "id": 96,
+  "unit": "Mixed practice",
+  "prompt": "She ___ lunch with a friend now.",
+  "options": [
+   "is having",
+   "has",
+   "have"
+  ],
+  "answer": "is having",
+  "explanation": "Have lunch fəaliyyət mənasındadır; indi baş verir."
+ },
+ {
+  "id": 97,
+  "unit": "Mixed practice",
+  "prompt": "How often ___ he visit his parents?",
+  "options": [
+   "does",
+   "do",
+   "is"
+  ],
+  "answer": "does",
+  "explanation": "He ilə sualda does; visit ilkin formada qalır."
+ },
+ {
+  "id": 98,
+  "unit": "Mixed practice",
+  "prompt": "What ___ you doing this evening?",
+  "options": [
+   "are",
+   "do",
+   "does"
+  ],
+  "answer": "are",
+  "explanation": "Planlaşdırılmış fəaliyyət üçün are you doing."
+ },
+ {
+  "id": 99,
+  "unit": "Mixed practice",
+  "prompt": "I ___ usually ___ late.",
+  "options": [
+   "don't / get up",
+   "am not / getting up",
+   "doesn't / gets up"
+  ],
+  "answer": "don't / get up",
+  "explanation": "I ilə Present Simple inkar: don't get up."
+ },
+ {
+  "id": 100,
+  "unit": "Mixed practice",
+  "prompt": "She ___ at the moment, can you call later?",
+  "options": [
+   "is driving",
+   "drives",
+   "drive"
+  ],
+  "answer": "is driving",
+  "explanation": "At the moment: is driving."
+ }
 ]
+
 const nav:{label:Page;icon:typeof LayoutDashboard;group:string}[]=[
  {label:'Overview',icon:LayoutDashboard,group:'LEARN'},{label:'Grammar Lab',icon:BookOpen,group:'LEARN'},{label:'Practice Lab',icon:Zap,group:'LEARN'},{label:'Sentence Builder',icon:PenLine,group:'LEARN'},{label:'Vocabulary',icon:BookMarked,group:'LEARN'},{label:'Mistake Journal',icon:Brain,group:'IMPROVE'},{label:'Smart Review',icon:RotateCcw,group:'IMPROVE'},{label:'Progress',icon:TrendingUp,group:'IMPROVE'}
 ]
@@ -26,13 +1222,29 @@ function App(){
  const [unit,setUnit]=useState<'Present Continuous'|'Present Simple'>('Present Continuous')
  const [qIndex,setQIndex]=useState(0),[selected,setSelected]=useState(''),[answered,setAnswered]=useState(false)
  const [correct,setCorrect]=useState<number[]>(()=>JSON.parse(localStorage.getItem('ell-correct')||'[]'))
+ const [attempts,setAttempts]=useState<{questionId:number;correct:boolean;selected:string;at:string}[]>(()=>JSON.parse(localStorage.getItem('ell-attempts')||'[]'))
+ const [mistakes,setMistakes]=useState<{questionId:number;prompt:string;selected:string;answer:string;explanation:string;at:string}[]>(()=>JSON.parse(localStorage.getItem('ell-mistakes')||'[]'))
  const [completed,setCompleted]=useState<string[]>(()=>JSON.parse(localStorage.getItem('ell-completed')||'[]'))
- const [sentence,setSentence]=useState(''),[search,setSearch]=useState(''),[reviewDone,setReviewDone]=useState<string[]>([]),[vocabKnown,setVocabKnown]=useState<string[]>([])
+ const [sentence,setSentence]=useState(''),[search,setSearch]=useState('')
+ const [reviewDone,setReviewDone]=useState<string[]>(()=>JSON.parse(localStorage.getItem('ell-review')||'[]'))
+ const [vocabKnown,setVocabKnown]=useState<string[]>(()=>JSON.parse(localStorage.getItem('ell-vocab')||'[]'))
  const [showSettings,setShowSettings]=useState(false)
  const current=questions[qIndex%questions.length]
  const filteredVocab=useMemo(()=>vocab.filter(v=>(v.word+v.meaning).toLowerCase().includes(search.toLowerCase())),[search])
+ const accuracy=attempts.length?Math.round(attempts.filter(a=>a.correct).length/attempts.length*100):0
  function go(next:Page){setPage(next);setMobileOpen(false)}
- function checkAnswer(){if(!answered&&selected===current.answer){const next=[...new Set([...correct,current.id])];setCorrect(next);localStorage.setItem('ell-correct',JSON.stringify(next))}setAnswered(true)}
+ function checkAnswer(){
+  if(answered||!selected)return
+  const isCorrect=selected===current.answer
+  const at=new Date().toISOString()
+  const attempt={questionId:current.id,correct:isCorrect,selected,at}
+  const nextAttempts=[...attempts,attempt]
+  setAttempts(nextAttempts);localStorage.setItem('ell-attempts',JSON.stringify(nextAttempts))
+  if(isCorrect){const next=[...new Set([...correct,current.id])];setCorrect(next);localStorage.setItem('ell-correct',JSON.stringify(next))}
+  else {const nextMistakes=[{questionId:current.id,prompt:current.prompt,selected,answer:current.answer,explanation:current.explanation,at},...mistakes];setMistakes(nextMistakes);localStorage.setItem('ell-mistakes',JSON.stringify(nextMistakes))}
+  setAnswered(true)
+ }
+ function completeUnit(name:string){const next=[...new Set([...completed,name])];setCompleted(next);localStorage.setItem('ell-completed',JSON.stringify(next))}
  function completeUnit(name:string){const next=[...new Set([...completed,name])];setCompleted(next);localStorage.setItem('ell-completed',JSON.stringify(next))}
  return <div className={dark?'app dark':'app light'}>
   <aside className={mobileOpen?'sidebar open':'sidebar'}>
@@ -46,20 +1258,20 @@ function App(){
    <header className="topbar"><button className="icon-btn menu-btn" onClick={()=>setMobileOpen(true)}><Menu size={20}/></button><div className="breadcrumb">Workspace <ChevronRight size={14}/><b>{page}</b></div><div className="top-actions"><div className="today"><span className="live-dot"/> PERSONAL MODE</div><button className="icon-btn" onClick={()=>setDark(v=>!v)}>{dark?<Sun size={18}/>:<Moon size={18}/>}</button><button className="avatar small" onClick={()=>setShowSettings(true)}>N</button></div></header>
    <div className="content">
    {page==='Overview'&&<><div className="welcome-row"><div><div className="eyebrow"><Sparkles size={14}/> YOUR PERSONAL LEARNING SPACE</div><h1>Make progress.<br/><span>One sentence at a time.</span></h1><p className="subhead">Bugünkü kiçik addımlar sabahkı sərbəst danışığın təməlidir.</p></div><div className="date-chip"><span>YOUR FOCUS</span><b>Consistency over intensity</b><small>Learn · Practice · Review</small></div></div>
-    <div className="stats-grid"><Stat icon={<Target/>} label="Practice accuracy" value={correct.length?Math.round(correct.length/5*100)+'%':'—'} note="Saved correct answers" tone="violet"/><Stat icon={<BookOpen/>} label="Units completed" value={completed.length+'/2'} note="First learning stage" tone="blue"/><Stat icon={<Zap/>} label="Correct answers" value={String(correct.length)} note="Saved results" tone="green"/><Stat icon={<Flame/>} label="Learning streak" value="—" note="Tracking planned" tone="orange"/></div>
+    <div className="stats-grid"><Stat icon={<Target/>} label="Practice accuracy" value={attempts.length?accuracy+'%':'—'} note={attempts.length+' attempts'} tone="violet"/><Stat icon={<BookOpen/>} label="Units completed" value={completed.length+'/2'} note="First learning stage" tone="blue"/><Stat icon={<Zap/>} label="Correct answers" value={String(correct.length)} note="Saved results" tone="green"/><Stat icon={<Flame/>} label="Learning streak" value="—" note="Tracking planned" tone="orange"/></div>
     <div className="dashboard-grid"><section className="panel focus-panel"><div className="panel-head"><div><span className="eyebrow">CONTINUE LEARNING</span><h2>Today’s focus</h2></div><span className="soft-tag">15–20 MIN</span></div><Focus icon={<BookOpen/>} label="GRAMMAR · UNIT 1" title="Present Continuous" desc="Actions happening now and around now." action="Continue lesson" onClick={()=>{setUnit('Present Continuous');go('Grammar Lab')}}/><Focus icon={<Clock3/>} label="REVIEW · 5 QUESTIONS" title="Quick practice" desc="Yadda qalan qaydaları yoxla və möhkəmləndir." action="Start practice" onClick={()=>go('Practice Lab')}/></section>
     <section className="panel progress-panel"><div className="panel-head"><div><span className="eyebrow">YOUR JOURNEY</span><h2>Learning progress</h2></div><Activity size={18} className="muted"/></div><div className="progress-ring-wrap"><div className="progress-ring" style={{'--progress':completed.length*180} as CSSProperties}><div><b>{completed.length*50}%</b><span>FOUNDATION</span></div></div><div className="progress-summary"><b>Build your foundation</b><p>İlk iki qrammatika mövzusunu tamamla, sonra qarışıq məşqlərə keç.</p><span className="status-line"><i/>{completed.length} of 2 units completed</span></div></div><div className="unit-progress"><div><span>Unit 1 · Present Continuous</span><b>{completed.includes('Present Continuous')?'Completed':'In progress'}</b></div><div className="bar"><i style={{width:completed.includes('Present Continuous')?'100%':'35%'}}/></div><div><span>Unit 2 · Present Simple</span><b>{completed.includes('Present Simple')?'Completed':'Not started'}</b></div><div className="bar"><i style={{width:completed.includes('Present Simple')?'100%':'0%'}}/></div></div></section></div>
     <section className="panel bottom-panel"><div className="panel-head"><div><span className="eyebrow">LEARNING PRINCIPLE</span><h2>Understand first. Automate next.</h2></div><Brain size={19} className="muted"/></div><p className="principle">ELL sadəcə düzgün cavabı yadda saxlamaq üçün deyil. Məqsəd qaydanı anlamaq, onu fərqli situasiyalarda tətbiq etmək və zamanla düşünmədən düzgün cümlə qurmaqdır.</p><div className="principle-tags"><span><Check size={13}/> Understand</span><span><Check size={13}/> Practice</span><span><Check size={13}/> Review</span><span><Check size={13}/> Apply</span></div></section></>}
    {page==='Grammar Lab'&&<><Heading eyebrow="KNOW THE RULES" title="Grammar Lab" desc="Qaydanı anla, nümunələrdə gör və öz cümlələrində tətbiq et."/><div className="tabs"><button className={unit==='Present Continuous'?'selected':''} onClick={()=>setUnit('Present Continuous')}>Unit 1 · Present Continuous</button><button className={unit==='Present Simple'?'selected':''} onClick={()=>setUnit('Present Simple')}>Unit 2 · Present Simple</button></div>{unit==='Present Continuous'?<GrammarContinuous/>:<GrammarSimple/>}<div className="complete-row"><span>{completed.includes(unit)?'Bu mövzu tamamlanıb.':'Mövzunu bitirdikdən sonra tamamlandı kimi işarələ.'}</span><button className="primary-btn" disabled={completed.includes(unit)} onClick={()=>completeUnit(unit)}>{completed.includes(unit)?'✓ Completed':'Mark as completed'}</button></div></>}
-   {page==='Practice Lab'&&<><Heading eyebrow="TEST YOUR UNDERSTANDING" title="Practice Lab" desc="Cavabı seç, nəticəni yoxla və izahı oxu. Səhv etmək öyrənmənin bir hissəsidir."/><div className="practice-layout"><section className="panel question-panel"><div className="question-meta"><span className="soft-tag">{current.unit}</span><span>QUESTION {(qIndex%questions.length)+1} / {questions.length}</span></div><div className="question-progress"><i style={{width:((qIndex%questions.length+1)/questions.length*100)+'%'}}/></div><h2>{current.prompt}</h2><div className="options">{current.options.map((option,i)=><button key={option} disabled={answered} className={'option '+(answered&&option===current.answer?'is-correct':'')+(answered&&selected===option&&option!==current.answer?' is-wrong':'')+(selected===option?' chosen':'')} onClick={()=>setSelected(option)}><span className="option-radio">{answered&&option===current.answer?<Check size={15}/>:String.fromCharCode(65+i)}</span>{option}</button>)}</div>{answered&&<div className={selected===current.answer?'feedback good':'feedback bad'}><b>{selected===current.answer?'Correct! Yaxşı iş.':'Not quite. Bir daha nəzər sal.'}</b><p>{current.explanation}</p></div>}<div className="question-footer"><span>{correct.length} correct answers saved</span>{answered?<button className="primary-btn" onClick={()=>{setQIndex(v=>v+1);setSelected('');setAnswered(false)}}>Next question <ChevronRight size={16}/></button>:<button className="primary-btn" disabled={!selected} onClick={checkAnswer}>Check answer</button>}</div></section><aside className="panel practice-aside"><div className="aside-icon"><Target/></div><h3>Practice with purpose</h3><p>Əvvəlcə cavab verməyə çalış. İzahı yalnız cavabını yoxladıqdan sonra oxu.</p><div className="mini-stat"><span>Saved correct answers</span><b>{correct.length}</b></div><div className="mini-stat"><span>Completed units</span><b>{completed.length}</b></div></aside></div></>}
+   {page==='Practice Lab'&&<><Heading eyebrow="TEST YOUR UNDERSTANDING" title="Practice Lab" desc="Cavabı seç, nəticəni yoxla və izahı oxu. Səhv etmək öyrənmənin bir hissəsidir."/><div className="practice-layout"><section className="panel question-panel"><div className="question-meta"><span className="soft-tag">{current.unit}</span><span>QUESTION {(qIndex%questions.length)+1} / {questions.length}</span></div><div className="question-progress"><i style={{width:((qIndex%questions.length+1)/questions.length*100)+'%'}}/></div><h2>{current.prompt}</h2><div className="options">{current.options.map((option,i)=><button key={option} disabled={answered} className={'option '+(answered&&option===current.answer?'is-correct':'')+(answered&&selected===option&&option!==current.answer?' is-wrong':'')+(selected===option?' chosen':'')} onClick={()=>setSelected(option)}><span className="option-radio">{answered&&option===current.answer?<Check size={15}/>:String.fromCharCode(65+i)}</span>{option}</button>)}</div>{answered&&<div className={selected===current.answer?'feedback good':'feedback bad'}><b>{selected===current.answer?'Correct! Yaxşı iş.':'Not quite. Bir daha nəzər sal.'}</b><p>{current.explanation}</p></div>}<div className="question-footer"><span>{correct.length} unique questions correct · {attempts.length} attempts</span>{answered?<button className="primary-btn" onClick={()=>{setQIndex(v=>v+1);setSelected('');setAnswered(false)}}>Next question <ChevronRight size={16}/></button>:<button className="primary-btn" disabled={!selected} onClick={checkAnswer}>Check answer</button>}</div></section><aside className="panel practice-aside"><div className="aside-icon"><Target/></div><h3>Practice with purpose</h3><p>Əvvəlcə cavab verməyə çalış. İzahı yalnız cavabını yoxladıqdan sonra oxu.</p><div className="mini-stat"><span>Saved correct answers</span><b>{correct.length}</b></div><div className="mini-stat"><span>Completed units</span><b>{completed.length}</b></div></aside></div></>}
    {page==='Sentence Builder'&&<><Heading eyebrow="BUILD YOUR OWN SENTENCES" title="Sentence Builder" desc="Tərcümə et, sərbəst cümlə qur və fikrini ingiliscə ifadə et."/><section className="panel builder-panel"><span className="soft-tag">TRANSLATION · MIXED TENSES</span><h2>Bu gün adətən maşın sürürəm, amma hazırda evdəyəm.</h2><p className="muted">Cümləni ingilis dilində yaz. Hələlik cavabını özün yoxla; AI qiymətləndirməsi sonrakı mərhələdə əlavə olunacaq.</p><textarea value={sentence} onChange={e=>setSentence(e.target.value)} placeholder="Write your sentence here..." rows={4}/><div className="builder-footer"><span>{sentence.trim()?sentence.trim().split(/\\s+/).length:0} words</span><button className="secondary-btn" onClick={()=>setSentence('')}><RotateCcw size={15}/> Clear</button></div><div className="hint-box"><CircleHelp size={17}/><div><b>Hint</b><p>Adətən təkrarlanan hərəkət üçün Present Simple, hazırkı vəziyyət üçün Present Simple + be istifadə oluna bilər.</p></div></div></section></>}
-   {page==='Vocabulary'&&<><Heading eyebrow="GROW YOUR WORD POWER" title="Vocabulary Lab" desc="Sözləri tək yox, mənası və real cümlədə istifadəsi ilə öyrən."/><div className="search-box"><Search size={17}/><input value={search} onChange={e=>setSearch(e.target.value)} placeholder="Search words or meanings..."/></div><div className="vocab-list">{filteredVocab.map(v=><div className="panel vocab-card" key={v.word}><div className="vocab-main"><div><h3>{v.word}</h3><span className="word-type">{v.type}</span></div><p>{v.meaning}</p></div><div className="vocab-example">“{v.example}”</div><button className={vocabKnown.includes(v.word)?'known-btn done':'known-btn'} onClick={()=>setVocabKnown(old=>old.includes(v.word)?old.filter(x=>x!==v.word):[...old,v.word])}>{vocabKnown.includes(v.word)?'✓ Learned':'Mark as learned'}</button></div>)}</div></>}
-   {page==='Mistake Journal'&&<><Heading eyebrow="LEARN FROM YOUR ERRORS" title="Mistake Journal" desc="Səhvlərini qeyd et və onları təkrarlanan nümunələrə çevir."/><Empty title="Your mistake journal is ready" desc="Practice Lab və Sentence Builder tapşırıqlarında səhv qeydləri aktivləşdirildikcə burada kateqoriyalar, təkrar sayı və düzəlişlər görünəcək." action="Go to Practice Lab" onClick={()=>go('Practice Lab')}/></>}
-   {page==='Smart Review'&&<><Heading eyebrow="SPACED REPETITION" title="Smart Review" desc="Öyrəndiklərini unutmamaq üçün qısa və planlı təkrarlar."/><div className="review-list">{[{t:'Present Continuous · am / is / are',d:'1 günlük təkrar',tag:'GRAMMAR'},{t:'Present Simple · do / does',d:'3 günlük təkrar',tag:'GRAMMAR'},{t:'Vocabulary · daily expressions',d:'7 günlük təkrar',tag:'VOCABULARY'}].map(item=><div className="panel review-card" key={item.t}><div className="review-symbol"><RotateCcw/></div><div className="review-copy"><span>{item.tag}</span><b>{item.t}</b><small>{item.d}</small></div><button className={reviewDone.includes(item.t)?'known-btn done':'secondary-btn'} onClick={()=>setReviewDone(old=>old.includes(item.t)?old:[...old,item.t])}>{reviewDone.includes(item.t)?'✓ Reviewed':'Mark reviewed'}</button></div>)}</div></>}
+   {page==='Vocabulary'&&<><Heading eyebrow="GROW YOUR WORD POWER" title="Vocabulary Lab" desc="Sözləri tək yox, mənası və real cümlədə istifadəsi ilə öyrən."/><div className="search-box"><Search size={17}/><input value={search} onChange={e=>setSearch(e.target.value)} placeholder="Search words or meanings..."/></div><div className="vocab-list">{filteredVocab.map(v=><div className="panel vocab-card" key={v.word}><div className="vocab-main"><div><h3>{v.word}</h3><span className="word-type">{v.type}</span></div><p>{v.meaning}</p></div><div className="vocab-example">“{v.example}”</div><button className={vocabKnown.includes(v.word)?'known-btn done':'known-btn'} onClick={()=>setVocabKnown(old=>{const next=old.includes(v.word)?old.filter(x=>x!==v.word):[...old,v.word];localStorage.setItem('ell-vocab',JSON.stringify(next));return next})}>{vocabKnown.includes(v.word)?'✓ Learned':'Mark as learned'}</button></div>)}</div></>}
+   {page==='Mistake Journal'&&<><Heading eyebrow="LEARN FROM YOUR ERRORS" title="Mistake Journal" desc="Practice Lab-da səhv etdiyin suallar burada avtomatik saxlanılır."/>{mistakes.length===0?<Empty title="No mistakes recorded yet" desc="Practice Lab-da cavabları yoxla. Səhv cavabların sualı, seçimin və düzgün izahı burada görünəcək." action="Go to Practice Lab" onClick={()=>go('Practice Lab')}/>:<div className="review-list">{mistakes.map(m=><div className="panel review-card" key={m.questionId+'-'+m.at}><div className="review-symbol"><X/></div><div className="review-copy"><span>QUESTION {m.questionId} · {m.at.slice(0,10)}</span><b>{m.prompt}</b><small>Seçdiyin: {m.selected} · Düzgün: {m.answer}</small><small>{m.explanation}</small></div></div>)}</div>}</>}
+   {page==='Smart Review'&&<><Heading eyebrow="SPACED REPETITION" title="Smart Review" desc="Öyrəndiklərini unutmamaq üçün qısa və planlı təkrarlar."/><div className="review-list">{[{t:'Present Continuous · am / is / are',d:'1 günlük təkrar',tag:'GRAMMAR'},{t:'Present Simple · do / does',d:'3 günlük təkrar',tag:'GRAMMAR'},{t:'Vocabulary · daily expressions',d:'7 günlük təkrar',tag:'VOCABULARY'}].map(item=><div className="panel review-card" key={item.t}><div className="review-symbol"><RotateCcw/></div><div className="review-copy"><span>{item.tag}</span><b>{item.t}</b><small>{item.d}</small></div><button className={reviewDone.includes(item.t)?'known-btn done':'secondary-btn'} onClick={()=>setReviewDone(old=>{const next=old.includes(item.t)?old:[...old,item.t];localStorage.setItem('ell-review',JSON.stringify(next));return next})}>{reviewDone.includes(item.t)?'✓ Reviewed':'Mark reviewed'}</button></div>)}</div></>}
    {page==='Progress'&&<><Heading eyebrow="MEASURE YOUR DEVELOPMENT" title="Progress Analytics" desc="Öyrənmə nəticələrini izləmək üçün şəffaf və real göstəricilər."/><div className="stats-grid"><Stat icon={<Check/>} label="Correct answers" value={String(correct.length)} note="Saved correct answers" tone="green"/><Stat icon={<BookOpen/>} label="Units completed" value={String(completed.length)} note="First two units" tone="blue"/><Stat icon={<BookMarked/>} label="Words learned" value={String(vocabKnown.length)} note="Vocabulary Lab" tone="violet"/><Stat icon={<Activity/>} label="Review sessions" value={String(reviewDone.length)} note="Marked reviews" tone="orange"/></div><div className="panel analytics-note"><h2>Honest progress tracking</h2><p>ELL yalnız real istifadəçi fəaliyyətini hesablayır. Hələ ölçülməyən bacarıqlar üçün süni faiz və CEFR səviyyəsi göstərilmir.</p></div></>}
    </div>
   </main>
-  {showSettings&&<div className="modal-backdrop" onClick={()=>setShowSettings(false)}><div className="settings-modal panel" onClick={e=>e.stopPropagation()}><div className="panel-head"><h2>Settings</h2><button className="icon-btn" onClick={()=>setShowSettings(false)}><X size={18}/></button></div><p>Personal learning preferences</p><div className="setting-row"><div><b>Appearance</b><small>Switch between dark and light themes</small></div><button className="secondary-btn" onClick={()=>setDark(v=>!v)}>{dark?<Sun size={15}/>:<Moon size={15}/>}{dark?'Light':'Dark'}</button></div><div className="setting-row"><div><b>Reset local data</b><small>Clear saved practice and unit progress</small></div><button className="danger-btn" onClick={()=>{localStorage.removeItem('ell-correct');localStorage.removeItem('ell-completed');setCorrect([]);setCompleted([])}}>Reset data</button></div><small className="muted">ELL v1.0 · Personal workspace</small></div></div>}
+  {showSettings&&<div className="modal-backdrop" onClick={()=>setShowSettings(false)}><div className="settings-modal panel" onClick={e=>e.stopPropagation()}><div className="panel-head"><h2>Settings</h2><button className="icon-btn" onClick={()=>setShowSettings(false)}><X size={18}/></button></div><p>Personal learning preferences</p><div className="setting-row"><div><b>Appearance</b><small>Switch between dark and light themes</small></div><button className="secondary-btn" onClick={()=>setDark(v=>!v)}>{dark?<Sun size={15}/>:<Moon size={15}/>}{dark?'Light':'Dark'}</button></div><div className="setting-row"><div><b>Reset local data</b><small>Clear saved practice and unit progress</small></div><button className="danger-btn" onClick={()=>{localStorage.removeItem('ell-correct');localStorage.removeItem('ell-completed');localStorage.removeItem('ell-attempts');localStorage.removeItem('ell-mistakes');localStorage.removeItem('ell-vocab');localStorage.removeItem('ell-review');setCorrect([]);setCompleted([]);setAttempts([]);setMistakes([]);setVocabKnown([]);setReviewDone([])}}>Reset data</button></div><small className="muted">ELL v1.0 · Personal workspace</small></div></div>}
  </div>
 }
 function Stat({icon,label,value,note,tone}:{icon:ReactNode;label:string;value:string;note:string;tone:string}){return <div className="panel stat-card"><div className={'stat-icon '+tone}>{icon}</div><span>{label}</span><strong>{value}</strong><small>{note}</small></div>}
