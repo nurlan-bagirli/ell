@@ -1245,7 +1245,6 @@ function App(){
   setAnswered(true)
  }
  function completeUnit(name:string){const next=[...new Set([...completed,name])];setCompleted(next);localStorage.setItem('ell-completed',JSON.stringify(next))}
- function completeUnit(name:string){const next=[...new Set([...completed,name])];setCompleted(next);localStorage.setItem('ell-completed',JSON.stringify(next))}
  return <div className={dark?'app dark':'app light'}>
   <aside className={mobileOpen?'sidebar open':'sidebar'}>
    <div className="brand"><div className="brand-mark">E</div><div><b>ELL</b><span>ENGLISH LEARNING LAB</span></div><button className="icon-btn mobile-close" onClick={()=>setMobileOpen(false)}><X size={18}/></button></div>
